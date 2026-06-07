@@ -1,0 +1,11 @@
+# Build artifacts
+*.exe
+*.dll
+*.pdb
+
+# IDE and OS files
+.vscode/
+.vs/
+.idea/
+Thumbs.db
+desktop.ini
